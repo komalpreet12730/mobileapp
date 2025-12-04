@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.projectapp">
+    <!-- Needed for Firebase, Internet, Glide, etc. -->
+    <uses-permission android:name="android.permission.INTERNET" /> <!-- ✅ ADD THIS FOR ANDROID 13+ NOTIFICATION PERMISSION -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Projectapp">
+        <activity
+            android:name=".TasksMigrationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StaffFeedbackDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StaffFeedbackListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CustomerFeedbackActivity"
+            android:exported="false" /> <!-- SplashActivity is the LAUNCHER (entry point) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Authentication & navigation -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" /> <!-- Customer screens -->
+        <activity
+            android:name=".CustomerDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CategoryItemsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CheckoutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PaymentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OrdersActivity"
+            android:exported="false" /> <!-- Admin screens -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManageUsersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddProductActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditProductActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminOrdersActivity"
+            android:exported="false" /> <!-- NEW: Task activities (added) -->
+        <activity
+            android:name=".AdminCreateTaskActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StaffTasksActivity"
+            android:exported="false" /> <!-- Staff screens -->
+        <activity
+            android:name=".StaffDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StaffProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ManageMenuActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

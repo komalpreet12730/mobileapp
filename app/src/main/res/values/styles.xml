@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme. Change parent to MaterialComponents if you use Material components -->
+    <style name="Theme.Projectapp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/md_white</item>
+
+        <!-- Secondary / accent -->
+        <item name="colorSecondary">@color/purple_700</item>
+        <item name="colorOnSecondary">@color/md_white</item>
+
+        <!-- App background and surfaces -->
+        <item name="android:colorBackground">@color/md_background</item>
+        <item name="colorSurface">@color/md_white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- Text appearances -->
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+
+        <!-- If you use the Material components (Buttons/TextInputLayout) -->
+        <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button</item>
+    </style>
+
+</resources>

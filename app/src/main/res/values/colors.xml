@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Existing app colors (keep if you already have them) -->
+    <color name="purple_700">#6A4FC8</color>
+    <color name="purple_500">#7E57C2</color>
+    <color name="purple_200">#B39DDB</color>
+    <color name="md_white">#FFFFFF</color>
+    <color name="md_background">#FFF5F8FB</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="error_color">#B00020</color>
+
+    <!-- >>> Add these cafe_* colors required by your resources >>> -->
+    <color name="cafe_primary">#6B4C3B</color>           <!-- warm brown -->
+    <color name="cafe_primary_dark">#4F372C</color>      <!-- darker brown -->
+    <color name="cafe_accent">#DCA97F</color>            <!-- creamy accent -->
+    <color name="cafe_background">#FFF7F3EE</color>      <!-- light background -->
+    <color name="cafe_text_primary">#2E2E2E</color>      <!-- dark text -->
+    <color name="cafe_text_secondary">#6E6E6E</color>    <!-- secondary text -->
+</resources>

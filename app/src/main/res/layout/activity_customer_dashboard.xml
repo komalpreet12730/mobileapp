@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="#FAF8F5">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#6F4E37"
+        android:padding="24dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/tvCustomerTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Customer Dashboard"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvWelcomeCustomer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome"
+            android:textSize="14sp"
+            android:textColor="#D4A574"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <Button
+                android:id="@+id/btnViewMenu"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="View Menu"
+                android:textSize="15sp"
+                android:textAllCaps="false"
+                android:backgroundTint="#F5E6D3"
+                android:textColor="#6F4E37"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- NEW: Give Feedback button -->
+            <Button
+                android:id="@+id/btnGiveFeedback"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Give Feedback"
+                android:textSize="15sp"
+                android:textAllCaps="false"
+                android:backgroundTint="#F5E6D3"
+                android:textColor="#6F4E37"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- NEW: Customer Feedback (view feedback history) -->
+            <Button
+                android:id="@+id/btnCustomerFeedback"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="My Feedback"
+                android:textSize="15sp"
+                android:textAllCaps="false"
+                android:backgroundTint="#F5E6D3"
+                android:textColor="#6F4E37"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Other customer content placeholders -->
+            <Button
+                android:id="@+id/btnOtherCustomerAction"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Other Action"
+                android:textAllCaps="false"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Logout Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLogoutCustomer"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Logout"
+        android:textAllCaps="false"
+        app:backgroundTint="#E53935"
+        app:cornerRadius="0dp"
+        android:layout_margin="0dp"/>
+</LinearLayout>

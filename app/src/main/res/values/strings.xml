@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">ProjectApp</string>
+
+    <!-- Staff profile strings -->
+    <string name="cd_profile_image">Profile image</string>
+    <string name="hint_profile_image_url">Profile Image URL (optional)</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_email">Email</string>
+    <string name="btn_save_profile">Save Profile</string>
+    <string name="hint_new_password">New Password</string>
+    <string name="btn_update_password">Update Password</string>
+
+    <!-- roles array -->
+    <string-array name="roles_array">
+        <item>Customer</item>
+        <item>Staff</item>
+        <item>Admin</item>
+    </string-array>
+
+    <!-- added string (required by your layout) -->
+    <string name="staff_avatar">Staff avatar</string>
+
+</resources>

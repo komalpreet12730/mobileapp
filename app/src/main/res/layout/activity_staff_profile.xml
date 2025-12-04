@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Profile Image Preview -->
+        <ImageView
+            android:id="@+id/ivProfilePreview"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:src="@mipmap/ic_launcher"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="8dp"
+            android:contentDescription="profile image" />
+
+        <Button
+            android:id="@+id/btnChooseImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose Image"
+            android:layout_gravity="center"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Progress for upload -->
+        <ProgressBar
+            android:id="@+id/uploadProgress"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:visibility="gone"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Profile Image URL (optional) -->
+        <EditText
+            android:id="@+id/etProfileImageUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Profile image URL (auto-filled after upload)"
+            android:inputType="textUri"
+            android:layout_marginBottom="12dp"
+            android:padding="12dp"
+            android:minHeight="48dp"
+            android:visibility="gone" />
+
+        <!-- Name -->
+        <EditText
+            android:id="@+id/etStaffName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full name"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="12dp"
+            android:padding="12dp"
+            android:minHeight="48dp" />
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/etStaffEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="12dp"
+            android:padding="12dp"
+            android:minHeight="48dp" />
+
+        <!-- Save Profile Button -->
+        <Button
+            android:id="@+id/btnSaveProfile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Profile"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#6A4FC8"
+            android:textColor="@android:color/white"
+            android:minHeight="48dp" />
+
+        <!-- New Password -->
+        <EditText
+            android:id="@+id/etStaffNewPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="New password (6+ chars)"
+            android:inputType="textPassword"
+            android:layout_marginBottom="12dp"
+            android:padding="12dp"
+            android:minHeight="48dp" />
+
+        <!-- Update Password Button -->
+        <Button
+            android:id="@+id/btnUpdatePassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Password"
+            android:backgroundTint="#6A4FC8"
+            android:textColor="@android:color/white"
+            android:minHeight="48dp" />
+
+    </LinearLayout>
+</ScrollView>

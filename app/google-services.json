@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "295288327867",
+    "firebase_url": "https://newdemofb-47d6e-default-rtdb.firebaseio.com",
+    "project_id": "newdemofb-47d6e",
+    "storage_bucket": "newdemofb-47d6e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295288327867:android:ec9b922d0ac00971b5a39e",
+        "android_client_info": {
+          "package_name": "com.example.demofb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCr1ipJ_L86fAatFlQCyHnejUpVj4TVlUk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295288327867:android:ea1269c813680600b5a39e",
+        "android_client_info": {
+          "package_name": "com.example.finalproject1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCr1ipJ_L86fAatFlQCyHnejUpVj4TVlUk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295288327867:android:9aa3b27f59171077b5a39e",
+        "android_client_info": {
+          "package_name": "com.example.projectapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCr1ipJ_L86fAatFlQCyHnejUpVj4TVlUk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
